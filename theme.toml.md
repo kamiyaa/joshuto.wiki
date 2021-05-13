@@ -15,7 +15,7 @@ invert = false
 ```
 
 ## Color
-Joshuto currently supports 16 colors:
+Joshuto supports 16 colors as well as hex colors via `rgb(r,g,b)`
 ```
 black
 red
