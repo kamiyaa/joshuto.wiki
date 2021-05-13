@@ -2,6 +2,7 @@
 Joshuto is configured from files inside `$XDG_CONFIG_HOME/joshuto` (usually `$HOME/.config/joshuto/` on GNU/Linux).
 
 - [joshuto.toml](https://github.com/kamiyaa/joshuto/wiki/Configuration#joshutotoml)
+- [keymap.toml](https://github.com/kamiyaa/joshuto/wiki/keymap.toml)
 
 ## joshuto.toml
 This file is for general configurations.
