@@ -1,5 +1,3 @@
-# Keymap
-
 # keymap.toml
 This file is for mapping keyboard keys to commands.
 
