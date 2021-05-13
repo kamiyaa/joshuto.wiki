@@ -10,6 +10,42 @@ This file is for mapping keyboard keys to commands.
 command = "new_tab"
 keys = [ "T" ]
 ```
+For more examples, take a look at [config/keymap.toml](https://github.com/kamiyaa/joshuto/blob/main/config/keymap.toml)
+
+# Keys available:
+
+To combine keys with Ctrl and Alt, simply have `ctrl+key`/`alt+key`
+where `key` is a valid key.
+
+In addition to the standard alphabet, Joshuto currently also support
+the following keys.
+```sh
+backspace
+backtab     # this is shift+tab
+left        # left arrow
+right
+up
+down
+home
+end
+page_up
+page_down
+delete
+insert
+escape
+f1
+f2
+f3
+f4
+f5
+f6
+f7
+f8
+f9
+f10
+f11
+f12
+```
 
 # Commands available:
 
@@ -40,6 +76,7 @@ keys = [ "T" ]
     - `sort reverse`: reverse the sorting
 
  - `show_workers`: show the pending IO operations and the current progress
+    - press `escape` to exit view
  - `toggle_hidden`: toggle hidden files
 
 ## Navigation
