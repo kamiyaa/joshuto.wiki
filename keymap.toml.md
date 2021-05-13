@@ -22,10 +22,10 @@ the following keys.
 ```sh
 backspace
 backtab     # this is shift+tab
-left        # left arrow
-right
-up
-down
+arrow_left
+arrow_right
+arrow_up
+arrow_down
 home
 end
 page_up
