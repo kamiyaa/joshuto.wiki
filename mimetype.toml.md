@@ -35,9 +35,6 @@ rs.app_list	= [
 	{ command = "micro" },
 	{ command = "gedit", fork = true, silent = true },
 	{ command = "bat", confirm_exit = true } ]
-
-# another way to write TOML
-
 ```
 
 each extension has the following fields:
