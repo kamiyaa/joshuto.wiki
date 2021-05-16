@@ -19,7 +19,13 @@ image_default	= [
 
 [extension]
 # inherit from image_default class
-png.inherit = "image_default"
+png.inherit	= "image_default"
+
+# inherit from image_default class
+jpg.inherit	= "image_default"
+# in addition, also add gimp for .jpg files only
+jpg.app_list	= [
+	{ command = "gimp", fork = true, silent = true } ]
 
 mkv.app_list	= [
 	{ command = "mpv", args = [ "--" ] , fork = true, silent = true },
@@ -31,12 +37,7 @@ rs.app_list	= [
 	{ command = "bat", confirm_exit = true } ]
 
 # another way to write TOML
-[extension.jpg]
-# inherit from image_default class
-inherit		= "image_default"
-# in addition, also add gimp for .jpg files only
-app_list	= [
-	{ command = "gimp", fork = true, silent = true } ]
+
 ```
 
 each extension has the following fields:
