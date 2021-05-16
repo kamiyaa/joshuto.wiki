@@ -5,6 +5,8 @@ There are currently 2 ways to configure opening files:
  - via extension
  - via mimetype (***CURRENTLY DOES NOT WORK***)
 
+
+## Class and inherit
 To alleviate the lack of variables and programmability in TOML,
 there is a section for users to specify "classes" called `[class]`.
 Here, users can specify a list of commands to open a file and inherit these
