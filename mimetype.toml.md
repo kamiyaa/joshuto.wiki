@@ -5,23 +5,45 @@ There are currently 2 ways to configure opening files:
  - via extension
  - via mimetype (***CURRENTLY DOES NOT WORK***)
 
+To alleviate the lack of variables and programmability in TOML,
+there is a section for users to specify "classes" called `[class]`.
+Here, users can specify a list of commands to open a file and inherit these
+for a specific file format.
+
+## Example
 ```toml
-[extension]
-png = [
+[class]
+image_default	= [
 	{ command = "qimgv", fork = true, silent = true },
-	{ command = "krita", fork = true, silent = true },
-	{ command = "mediainfo", confirm_exit = true } ]
-mkv = [
+	{ command = "krita", fork = true, silent = true } ]
+
+[extension]
+# inherit from image_default class
+png.inherit = "image_default"
+
+# another way to write TOML
+[extension.jpg]
+# inherit from image_default class
+inherit		= "image_default"
+# in addition, also add gimp for .jpg files only
+app_list	= [
+	{ command = "gimp", fork = true, silent = true } ]
+
+mkv.app_list	= [
 	{ command = "mpv", args = [ "--" ] , fork = true, silent = true },
 	{ command = "mediainfo", confirm_exit = true },
 	{ command = "mpv", args = [ "--mute", "on", "--" ], fork = true, silent = true } ]
-rs = [
+rs.app_list	= [
 	{ command = "micro" },
 	{ command = "gedit", fork = true, silent = true },
 	{ command = "bat", confirm_exit = true } ]
 ```
 
-each extension is a list of objects that specify how to open the file:
+each extension has the following fields:
+ - `inherit`: string indicating the class to inherit from, if any
+ - `app_list`: list of commands
+
+each command has the following fields:
  - `command`: the command to run
  - `args`: (optional) list of arguments for the command
  - `fork`: tells joshuto to run the program in foreground or background
