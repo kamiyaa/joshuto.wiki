@@ -147,6 +147,7 @@ f12
     - case insensitive
  - `search_glob`: search via shell globbing
     - `:search_glob *.png`
+ - `search_skim`: search via skim
  - `search_next`: go to next search result
  - `search_prev`: go to previous search result
  - `select`: select current file
