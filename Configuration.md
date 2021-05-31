@@ -1,5 +1,8 @@
 # Configuration
-Joshuto is configured from files inside `$XDG_CONFIG_HOME/joshuto` (usually `$HOME/.config/joshuto/` on GNU/Linux).
+Joshuto reads configurations from the following directories using environment variables (in order of precedence):
+ - `$JOSHUTO_CONFIG_HOME`
+ - `$XDG_CONFIG_HOME/joshuto`
+ - `$HOME/.config/joshuto`
 
 Joshuto can currently be configured using the following files:
 
