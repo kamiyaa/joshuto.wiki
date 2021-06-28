@@ -68,6 +68,7 @@ f12
 
  - `shell`: runs a shell command
    - Example: `:shell touch file.txt` will create a file called `file.txt`
+ - `spawn`: runs a shell command in the background
 
  - `sort`: change the sort method
     - `sort lexical`: sort lexically (`10.txt` comes before `2.txt`)
@@ -141,6 +142,7 @@ f12
     - cursor will be set to the beginning of the file name
 
  - `set_mode`: Set read, write, execute permissions of current file
+ - `touch`: create a new file or update an existing file's modified time
 
 ## Search
  - `search`: search via string
