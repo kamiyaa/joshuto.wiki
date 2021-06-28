@@ -67,7 +67,7 @@ fg = "cyan"
 bold = true
 
 # for invalid symlinks
-[link]
+[link_invalid]
 fg = "red"
 bold = true
 
