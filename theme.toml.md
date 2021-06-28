@@ -66,6 +66,11 @@ bold = true
 fg = "cyan"
 bold = true
 
+# for invalid symlinks
+[link]
+fg = "red"
+bold = true
+
 # for sockets
 [socket]
 fg = "light_magenta"
