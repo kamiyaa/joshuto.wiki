@@ -62,6 +62,20 @@ f12
  - `force_quit`: forcefully quits joshuto
    - will ***NOT*** wait for IO operations to complete
 
+ - `quit_to_cwd`: quits joshuto and writes the current directory to a file specified by `--lastdir` command line option
+   - works with the following bash function:
+```bash
+function joshuto() {
+	CWD_FILE="/tmp/$USER/joshuto-cwd"
+	env joshuto --lastdir "$CWD_FILE" $@
+
+	if [ -e "$CWD_FILE" ]; then
+		JOSHUTO_CWD=$(cat "$CWD_FILE")
+		rm "$CWD_FILE" && cd "$JOSHUTO_CWD"
+	fi
+}
+```
+
  - `:`: opens the command prompt
    - this does not execute the command, but merely sets the text to it
    - Example: `:cd /` will open up the command prompt with `cd /` already written
