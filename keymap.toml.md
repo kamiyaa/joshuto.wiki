@@ -66,7 +66,8 @@ f12
    - works with the following bash function:
 ```bash
 function joshuto() {
-	CWD_FILE="/tmp/$USER/joshuto-cwd"
+	TIMESTAMP=$(date '+%Y%m%d-%H%M%S')
+	CWD_FILE="/tmp/$USER/joshuto-cwd-$TIMESTAMP"
 	env joshuto --last-dir "$CWD_FILE" $@
 
 	if [ -e "$CWD_FILE" ]; then
