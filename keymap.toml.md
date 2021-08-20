@@ -67,7 +67,7 @@ f12
 ```bash
 function joshuto() {
 	CWD_FILE="/tmp/$USER/joshuto-cwd"
-	env joshuto --lastdir "$CWD_FILE" $@
+	env joshuto --last-dir "$CWD_FILE" $@
 
 	if [ -e "$CWD_FILE" ]; then
 		JOSHUTO_CWD=$(cat "$CWD_FILE")
