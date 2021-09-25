@@ -4,7 +4,7 @@ This file is for mapping keyboard keys to commands.
 ```toml
 mapcommand = [
     { keys = [ "T" ], command = "new_tab" },
-    ...
+    # ...
 ]
 ```
 
