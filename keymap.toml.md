@@ -156,6 +156,12 @@ function joshuto() {
  - `rename_prepend`: opens the command prompt with the rename command and the current file name filled in.
     - cursor will be set to the beginning of the file name
 
+ - `copy_filename`: copy the file name to clipboard
+    - clipboard support requires xsel, xclip, or wl-copy
+ - `copy_filename_without_extension`: copy the file name without the extension to clipboard
+ - `copy_filepath`: copy the file path to clipboard
+ - `copy_dirpath`: copy the current directory path to clipboard
+
  - `set_mode`: Set read, write, execute permissions of current file
  - `touch`: create a new file or update an existing file's modified time
 
