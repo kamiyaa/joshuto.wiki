@@ -2,14 +2,12 @@
 This file is for mapping keyboard keys to commands.
 
 ```toml
-# Put all your mappings under [keymap]
-[keymap]
-
-# Example of mapping capital t to new_tab command
-[[mapcommand]]
-command = "new_tab"
-keys = [ "T" ]
+mapcommand = [
+    { keys = [ "T" ], command = "new_tab" },
+    ...
+]
 ```
+
 For more examples, take a look at [config/keymap.toml](https://github.com/kamiyaa/joshuto/blob/main/config/keymap.toml)
 
 # Keys available:
